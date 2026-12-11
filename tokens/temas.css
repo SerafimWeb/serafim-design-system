@@ -1,0 +1,314 @@
+/* ============================================================
+   SERAFIM · TEMAS (papéis --t-*)
+   GERADO por scripts/gerar.mjs a partir de tokens/tokens.json (v2.0.0, 2026-12-11).
+   NÃO EDITE À MÃO: mude o JSON e rode `node scripts/gerar.mjs`.
+   ============================================================ */
+/* Carregue DEPOIS de tokens.css. O tema padrão (serafim) vale em :root; os outros valem dentro de um elemento com data-tema="id"
+   (ex.: <html data-tema="olho-do-pai">) e só sobrescrevem os papéis que diferem.
+   Os --t-*-hsl são a mesma cor como tripla HSL sem a função ("190 84% 55%"), para o padrão shadcn/Tailwind:
+   --primary: var(--t-action-hsl);  e depois  hsl(var(--primary) / .5). Só existem onde o papel resolve para um hex. */
+
+/* Serafim · editorial e público · alvo */
+:root,
+[data-tema="serafim"] {
+  --t-bg: var(--s-black);
+  --t-bg-hsl: 231 37% 4%;
+  --t-bg-2: var(--s-surface);
+  --t-bg-2-hsl: 231 30% 8%;
+  --t-bg-3: var(--s-raised);
+  --t-bg-3-hsl: 229 28% 12%;
+  --t-border: var(--s-ln2);
+  --t-fg: var(--s-text);
+  --t-fg-hsl: 44 22% 90%;
+  --t-fg-2: var(--s-text-3);
+  --t-fg-2-hsl: 42 9% 57%;
+  --t-fg-3: var(--s-text-4);
+  --t-fg-3-hsl: 38 9% 33%;
+  --t-accent: var(--s-ion);
+  --t-accent-hsl: 188 85% 56%;
+  --t-accent-2: var(--s-gold);
+  --t-accent-2-hsl: 41 54% 54%;
+  --t-action: var(--s-ion);
+  --t-action-hsl: 188 85% 56%;
+  --t-action-on: var(--s-black);
+  --t-action-on-hsl: 231 37% 4%;
+  --t-ok: var(--s-ok);
+  --t-ok-hsl: 160 84% 39%;
+  --t-warn: var(--s-warn);
+  --t-warn-hsl: 38 92% 50%;
+  --t-bad: var(--s-red);
+  --t-bad-hsl: 358 75% 59%;
+  --t-font-display: var(--font-serif);
+  --t-font-body: var(--font-body);
+  --t-font-mono: var(--font-mono);
+  --t-radius: var(--radius-md);
+  --t-radius-lg: var(--radius-lg);
+}
+
+/* Serafim · operacional (apps e consoles) · alvo */
+[data-tema="operacional"] {
+  --t-bg: var(--s-black);
+  --t-bg-hsl: 231 37% 4%;
+  --t-bg-2: var(--s-dark);
+  --t-bg-2-hsl: 228 33% 6%;
+  --t-bg-3: var(--s-surface);
+  --t-bg-3-hsl: 231 30% 8%;
+  --t-border: var(--s-border);
+  --t-accent: var(--s-ion);
+  --t-accent-hsl: 188 85% 56%;
+  --t-accent-2: var(--s-violet);
+  --t-accent-2-hsl: 262 83% 58%;
+  --t-action: var(--s-green);
+  --t-action-hsl: 152 100% 45%;
+  --t-action-on: var(--s-black);
+  --t-action-on-hsl: 231 37% 4%;
+  --t-font-display: 'Fraunces', Georgia, serif;
+  --t-font-body: 'IBM Plex Sans', system-ui, sans-serif;
+  --t-font-mono: 'JetBrains Mono', monospace;
+}
+
+/* Serafim · neon verde (home e Cyber Range) · espelho */
+[data-tema="neon-verde"] {
+  --t-bg: #020203;
+  --t-bg-hsl: 240 20% 1%;
+  --t-bg-2: #05080f;
+  --t-bg-2-hsl: 222 50% 4%;
+  --t-border: rgba(0,255,157,.20);
+  --t-fg: #d4ecff;
+  --t-fg-hsl: 207 100% 92%;
+  --t-fg-2: #5a7a92;
+  --t-fg-2-hsl: 206 24% 46%;
+  --t-fg-3: #5a7a92;
+  --t-fg-3-hsl: 206 24% 46%;
+  --t-accent: #00ff9d;
+  --t-accent-hsl: 157 100% 50%;
+  --t-accent-2: #00a8ff;
+  --t-accent-2-hsl: 200 100% 50%;
+  --t-action: #00ff9d;
+  --t-action-hsl: 157 100% 50%;
+  --t-action-on: #020203;
+  --t-action-on-hsl: 240 20% 1%;
+  --t-ok: #00ff9d;
+  --t-ok-hsl: 157 100% 50%;
+  --t-warn: #ffd700;
+  --t-warn-hsl: 51 100% 50%;
+  --t-bad: #ff3366;
+  --t-bad-hsl: 345 100% 60%;
+  --t-font-display: 'Azonix', 'Outfit', sans-serif;
+  --t-font-body: 'Outfit', system-ui, sans-serif;
+  --t-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --t-radius: 6px;
+  --t-radius-lg: 8px;
+  --t-x-ciano: #00e5ff;
+  --t-x-roxo: #a855f7;
+  --t-x-laranja: #ff9f43;
+  --t-x-rosa: #ff1744;
+}
+
+/* STERM · Bug Bounty (time RED) · espelho */
+[data-tema="sterm"] {
+  --t-bg: #000000;
+  --t-bg-hsl: 0 0% 0%;
+  --t-bg-2: #040506;
+  --t-bg-2-hsl: 210 20% 2%;
+  --t-border: #21242c;
+  --t-fg: #f1f5f9;
+  --t-fg-hsl: 210 40% 96%;
+  --t-fg-2: #7588a3;
+  --t-fg-2-hsl: 215 20% 55%;
+  --t-fg-3: #7588a3;
+  --t-fg-3-hsl: 215 20% 55%;
+  --t-accent: #e83030;
+  --t-accent-hsl: 0 80% 55%;
+  --t-accent-2: #8033cc;
+  --t-accent-2-hsl: 270 60% 50%;
+  --t-action: #e83030;
+  --t-action-hsl: 0 80% 55%;
+  --t-action-on: #f8fafc;
+  --t-action-on-hsl: 210 40% 98%;
+  --t-ok: #22c365;
+  --t-ok-hsl: 145 70% 45%;
+  --t-warn: #f9bc06;
+  --t-warn-hsl: 45 95% 50%;
+  --t-bad: #e23636;
+  --t-bad-hsl: 0 75% 55%;
+  --t-font-display: 'Inter', system-ui, sans-serif;
+  --t-font-body: 'Inter', system-ui, sans-serif;
+  --t-font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --t-radius: 0px;
+  --t-radius-lg: 0px;
+  --t-x-severidade-critica: #ee2b2b;
+  --t-x-severidade-alta: #f97a1f;
+  --t-x-severidade-media: #f9bc06;
+  --t-x-severidade-baixa: #3c8cdd;
+  --t-x-severidade-info: #7588a3;
+  --t-x-time-azul: #3c8cdd;
+}
+
+/* Olho do Pai · painel e app · espelho */
+[data-tema="olho-do-pai"] {
+  --t-bg: #07090f;
+  --t-bg-hsl: 225 36% 4%;
+  --t-bg-2: #0b0e17;
+  --t-bg-2-hsl: 225 35% 7%;
+  --t-bg-3: #0f1320;
+  --t-bg-3-hsl: 226 36% 9%;
+  --t-border: #1c2438;
+  --t-fg: #e8edf5;
+  --t-fg-hsl: 217 39% 94%;
+  --t-fg-2: #8898b0;
+  --t-fg-2-hsl: 216 20% 61%;
+  --t-fg-3: #4a5870;
+  --t-fg-3-hsl: 218 20% 36%;
+  --t-accent: #00d4ff;
+  --t-accent-hsl: 190 100% 50%;
+  --t-accent-2: #7c3aed;
+  --t-accent-2-hsl: 262 83% 58%;
+  --t-action: #00d4ff;
+  --t-action-hsl: 190 100% 50%;
+  --t-action-on: #07090f;
+  --t-action-on-hsl: 225 36% 4%;
+  --t-ok: #00ff88;
+  --t-ok-hsl: 152 100% 50%;
+  --t-warn: #ffa820;
+  --t-warn-hsl: 37 100% 56%;
+  --t-bad: #ff3b5c;
+  --t-bad-hsl: 350 100% 62%;
+  --t-font-display: 'Azonix', 'IBM Plex Mono', monospace;
+  --t-font-body: 'IBM Plex Sans', system-ui, sans-serif;
+  --t-font-mono: 'IBM Plex Mono', monospace;
+  --t-radius: 4px;
+  --t-radius-lg: 6px;
+  --t-x-roxo: #b04dff;
+  --t-x-laranja: #ff6b35;
+  --t-x-ciano-2: #00a8cc;
+}
+
+/* Olho do Pai · variante 'mãe' (landing) · espelho */
+[data-tema="olho-da-mae"] {
+  --t-bg: #04080f;
+  --t-bg-hsl: 218 58% 4%;
+  --t-bg-2: #070d18;
+  --t-bg-2-hsl: 219 55% 6%;
+  --t-bg-3: #0d1526;
+  --t-bg-3-hsl: 221 49% 10%;
+  --t-border: rgba(255,255,255,.06);
+  --t-fg: #f0f4ff;
+  --t-fg-hsl: 224 100% 97%;
+  --t-fg-2: #a8b8d0;
+  --t-fg-2-hsl: 216 30% 74%;
+  --t-fg-3: #4a5c78;
+  --t-fg-3-hsl: 217 24% 38%;
+  --t-accent: #ff2975;
+  --t-accent-hsl: 339 100% 58%;
+  --t-accent-2: #c026d3;
+  --t-accent-2-hsl: 293 69% 49%;
+  --t-action: #ff2975;
+  --t-action-hsl: 339 100% 58%;
+  --t-ok: #00e87a;
+  --t-ok-hsl: 152 100% 45%;
+  --t-warn: #ffb020;
+  --t-warn-hsl: 39 100% 56%;
+  --t-font-display: 'Azonix', 'JetBrains Mono', monospace;
+  --t-font-body: 'Inter', system-ui, sans-serif;
+  --t-font-mono: 'JetBrains Mono', monospace;
+  --t-x-rosa-claro: #ff6b9d;
+}
+
+/* CYBERMECH · HUD do jogo (neon tático) · espelho */
+[data-tema="cybermech-jogo"] {
+  --t-bg: #06080a;
+  --t-bg-hsl: 210 25% 3%;
+  --t-bg-2: #0b0d10;
+  --t-bg-2-hsl: 216 19% 5%;
+  --t-bg-3: #121519;
+  --t-bg-3-hsl: 214 16% 8%;
+  --t-border: rgba(57,255,106,.2);
+  --t-fg: #eef2e8;
+  --t-fg-hsl: 84 28% 93%;
+  --t-fg-2: #7f9c86;
+  --t-fg-2-hsl: 134 13% 55%;
+  --t-fg-3: #7f9c86;
+  --t-fg-3-hsl: 134 13% 55%;
+  --t-accent: #39ff6a;
+  --t-accent-hsl: 135 100% 61%;
+  --t-accent-2: #00e5ff;
+  --t-accent-2-hsl: 186 100% 50%;
+  --t-action: #39ff6a;
+  --t-action-hsl: 135 100% 61%;
+  --t-action-on: #06080a;
+  --t-action-on-hsl: 210 25% 3%;
+  --t-ok: #39ff6a;
+  --t-ok-hsl: 135 100% 61%;
+  --t-warn: #ffe14d;
+  --t-warn-hsl: 50 100% 65%;
+  --t-bad: #ff2d3d;
+  --t-bad-hsl: 355 100% 59%;
+  --t-font-display: 'Consolas', 'Courier New', monospace;
+  --t-font-body: 'Consolas', 'Courier New', monospace;
+  --t-font-mono: 'JetBrains Mono', Consolas, 'Courier New', monospace;
+  --t-radius: 4px;
+  --t-radius-lg: 8px;
+  --t-x-quente: #ff8a1f;
+  --t-x-jogador: #39ff6a;
+  --t-x-ia-rebelde: #ff2d3d;
+  --t-x-aliado: #00e5ff;
+}
+
+/* CYBERMECH · sala de comando (Esquadrão, Campanha, Hangar, Config) · espelho */
+[data-tema="cybermech-sala"] {
+  --t-bg: #04101c;
+  --t-bg-hsl: 210 75% 6%;
+  --t-bg-2: rgba(4,14,26,.92);
+  --t-fg: #eef2e8;
+  --t-fg-hsl: 84 28% 93%;
+  --t-fg-2: #87a9c2;
+  --t-fg-2-hsl: 205 33% 65%;
+  --t-fg-3: #87a9c2;
+  --t-fg-3-hsl: 205 33% 65%;
+  --t-accent: #3fe6ff;
+  --t-accent-hsl: 188 100% 62%;
+  --t-accent-2: #ffc43d;
+  --t-accent-2-hsl: 42 100% 62%;
+  --t-action: #ff8a1f;
+  --t-action-hsl: 29 100% 56%;
+  --t-action-on: #06080a;
+  --t-action-on-hsl: 210 25% 3%;
+  --t-warn: #ffc43d;
+  --t-warn-hsl: 42 100% 62%;
+  --t-bad: #ff5a5a;
+  --t-bad-hsl: 0 100% 68%;
+  --t-font-display: Bahnschrift, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --t-font-body: Bahnschrift, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* CYBERMECH · site público (âmbar industrial) · espelho */
+[data-tema="cybermech-site"] {
+  --t-bg: #090b0f;
+  --t-bg-hsl: 220 25% 5%;
+  --t-bg-2: #11161c;
+  --t-bg-2-hsl: 213 24% 9%;
+  --t-bg-3: #14191f;
+  --t-bg-3-hsl: 213 22% 10%;
+  --t-fg: #d7dce1;
+  --t-fg-hsl: 210 14% 86%;
+  --t-fg-2: #97a1ac;
+  --t-fg-2-hsl: 211 11% 63%;
+  --t-fg-3: #7d8996;
+  --t-fg-3-hsl: 211 11% 54%;
+  --t-accent: #ffd000;
+  --t-accent-hsl: 49 100% 50%;
+  --t-accent-2: #35c8ff;
+  --t-accent-2-hsl: 196 100% 60%;
+  --t-action: #ffd000;
+  --t-action-hsl: 49 100% 50%;
+  --t-ok: #5dff8a;
+  --t-ok-hsl: 137 100% 68%;
+  --t-font-display: 'Chakra Petch', system-ui, sans-serif;
+  --t-font-body: 'Barlow', system-ui, sans-serif;
+  --t-font-mono: 'Barlow', system-ui, sans-serif;
+  --t-radius: 0px;
+  --t-radius-lg: 0px;
+  --t-x-osso: #f4f4f1;
+  --t-x-aco: #89929e;
+}

@@ -1,0 +1,112 @@
+/* ============================================================
+   SERAFIM · DESIGN TOKENS · v2.0.0
+   GERADO por scripts/gerar.mjs a partir de tokens/tokens.json (v2.0.0, 2026-12-11).
+   NÃO EDITE À MÃO: mude o JSON e rode `node scripts/gerar.mjs`.
+   ============================================================ */
+
+:root {
+
+  /* ── Fundo · Obsidiana ── */
+  --s-black:       #06070d; /* fundo primário da página */
+  --s-dark:        #0a0c14; /* superfície elevada */
+  --s-surface:     #0f111c; /* card / painel */
+  --s-raised:      #161927; /* inset / estado ativo (novo na v2; vinha do Sistema Visual de 22/06) */
+  --s-border:      #1c2032; /* borda, trilho, hover */
+  --s-border-glow: #2a2a4a; /* borda com brilho (v1) */
+
+  /* ── Texto · Tinta (giz quente) ── */
+  --s-text:   #ece9e1; /* texto principal */
+  --s-text-2: #cfc8b8; /* texto de parágrafo */
+  --s-text-3: #9b9587; /* texto secundário */
+  --s-text-4: #5d574d; /* texto terciário / desativado */
+  --s-muted:  #322e28; /* quase invisível */
+
+  /* ── ÍON · ciano da marca (a alma do wordmark) ── */
+  --s-ion:        #2fd4ee;              /* VALOR CANÔNICO da cor de marca */
+  --s-ion2:       #67e6f8;              /* hover / destaque */
+  --s-ion3:       #a9f2fb;              /* realce claro */
+  --s-ion-ghost:  rgba(47,212,238,.10); /* fundo translúcido */
+  --s-ion-glow:   rgba(47,212,238,.34); /* brilho */
+  --s-cyan:       #2fd4ee;              /* LEGADO: alias de s-ion (a v1 já o alinhou). Use s-ion. */
+  --s-cyan2:      #67e6f8;              /* LEGADO: alias de s-ion2. */
+  --s-cyan-ghost: rgba(47,212,238,.10); /* LEGADO: alias de s-ion-ghost. */
+  --s-cyan-glow:  rgba(47,212,238,.22); /* LEGADO: brilho mais fraco da v1 (.22); a v1 o usa em s-glow-cyan. */
+
+  /* ── Os quatro times (e o vermelho do wordmark) ── */
+  --s-red-team:     #ff3b4a;              /* RED · ofensiva */
+  --s-red-team-g:   rgba(255,59,74,.32);  /* brilho do red */
+  --s-blue-team:    #3b8cff;              /* BLUE · defesa */
+  --s-blue-team-g:  rgba(59,140,255,.32); /* brilho do blue */
+  --s-green-team:   #27e08a;              /* GREEN · construção */
+  --s-green-team-g: rgba(39,224,138,.32); /* brilho do green */
+  --s-gold-team:    #ffb627;              /* GOLD · comunidade (Cyber Café). ATENÇÃO: não confundir com s-gold (áureo) */
+  --s-gold-team-g:  rgba(255,182,39,.32); /* brilho do gold */
+  --s-wred:         #ff2e3f;              /* o vermelho do 'WEB' no wordmark (novo na v2) */
+  --s-wred-g:       rgba(255,46,63,.4);   /* brilho do wred (novo na v2) */
+
+  /* ── Violeta · acento secundário operacional (IA, plataforma) ── */
+  --s-violet:       #7c3aed;              /* violeta da plataforma operacional: serafim13 (tailwind serafim.purple) e Olho do Pai (landing). Novo na v2. */
+  --s-violet-ghost: rgba(124,58,237,.12); /* fundo translúcido (novo na v2) */
+
+  /* ── Níveis de scan N1–N4 (semântica) ── */
+  --s-n1: var(--s-green-team); /* N1 passivo (herdado do DS de maio: verde; matiz preservado, valor agora é o do time) */
+  --s-n2: var(--s-blue-team);  /* N2 ativo (azul) */
+  --s-n3: var(--s-gold-team);  /* N3 gladiator (âmbar) */
+  --s-n4: var(--s-red-team);   /* N4 pentest (vermelho) */
+
+  /* ── Terminal · mono verde ── */
+  --s-term:      #3ee07f;             /* texto de terminal, prompt */
+  --s-term2:     #8bf0b0;             /* realce */
+  --s-term-glow: rgba(62,224,127,.5); /* brilho */
+
+  /* ── Áureo · acento secundário (dourado fosco) ── */
+  --s-gold:       #c9a04a;              /* dourado fosco. NÃO tem alias curto: --gold curto é o s-gold-team (#ffb627) */
+  --s-gold2:      #e2bd6c;
+  --s-gold3:      #f3d68f;
+  --s-gold-ghost: rgba(201,160,74,.10);
+  --s-gold-glow:  rgba(201,160,74,.22);
+
+  /* ── Verde de ação (CTA) e estado ── */
+  --s-green:       #00e87a;             /* verde de CTA / estado ativo (é o equivalente canônico do 'primary' neon do app serafim13) */
+  --s-green2:      #00c462;
+  --s-green-ghost: rgba(0,232,122,.08);
+  --s-green-glow:  rgba(0,232,122,.20);
+  --s-ok:          #10b981;             /* sucesso */
+  --s-warn:        #f59e0b;             /* aviso */
+  --s-red:         #e5484d;             /* erro / perigo */
+  --s-red2:        #f76e72;
+  --s-red-ghost:   rgba(229,72,77,.10);
+
+  /* ── Linhas · hairlines ── */
+  --s-ln:  rgba(236,233,225,.05);
+  --s-ln2: rgba(236,233,225,.09); /* borda padrão de card */
+  --s-ln3: rgba(236,233,225,.16);
+
+  /* ── Tipografia ── */
+  --font-azonix: 'Azonix', 'Orbitron', monospace;          /* wordmark e números de destaque. Licença da Azonix A CONFERIR (ver docs/01-analise.md) */
+  --font-serif:  'Cormorant Garamond', Georgia, serif;     /* títulos (peso 300, itálico para ênfase) */
+  --font-body:   'Space Grotesk', system-ui, sans-serif;   /* corpo e UI */
+  --font-body2:  'DM Sans', system-ui, sans-serif;         /* alternativa de corpo (v1) */
+  --font-mono:   'JetBrains Mono', 'Fira Code', monospace; /* terminal, código, rótulos // */
+
+  /* ── Raio, sombra, gradiente, movimento, layout ── */
+  --radius-sm:       4px;
+  --radius-md:       8px;
+  --radius-lg:       12px;                                                                        /* card */
+  --radius-xl:       20px;
+  --max-width:       1200px;
+  --s-shadow-sm:     0 2px 8px rgba(0,0,0,.4);
+  --s-shadow-md:     0 4px 20px rgba(0,0,0,.6), 0 0 0 1px var(--s-border);
+  --s-shadow-card:   0 8px 32px rgba(0,0,0,.5), 0 1px 0 rgba(255,255,255,.04) inset;
+  --s-glow-cyan:     0 0 20px var(--s-cyan-glow), 0 0 60px rgba(47,212,238,.06);                  /* CORRIGIDO na v2: a v1 usava rgba(52,210,230,.06), o ciano antigo #34d2e6 */
+  --s-glow-gold:     0 0 20px var(--s-gold-glow), 0 0 60px rgba(201,160,74,.06);
+  --s-gradient-hero: linear-gradient(135deg, #06070d 0%, #0a0c14 50%, #080618 100%);
+  --s-gradient-card: linear-gradient(145deg, #0f111c 0%, #0a0c14 100%);
+  --s-gradient-cyan: linear-gradient(135deg, var(--s-cyan) 0%, var(--s-gold) 100%);
+  --s-gradient-glow: radial-gradient(ellipse at center, var(--s-cyan-ghost) 0%, transparent 70%);
+  --ease-expo:       cubic-bezier(0.16, 1, 0.3, 1);                                               /* entradas (a v1 já o usava; o DS de maio preferia .22,1,.36,1, quase igual) */
+  --ease-smooth:     cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast:        150ms;
+  --dur-base:        300ms;
+  --dur-slow:        500ms;
+}

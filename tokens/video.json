@@ -1,0 +1,147 @@
+{
+  "versao": "1.0.0",
+  "data": "2026-12-11",
+  "fonte": "Camada de VÍDEO: o que a casa já usa nos vídeos curtos (explainroo) e que vale preservar. O CÓDIGO que desenha isto continua morando em SerafimWeb/pauta (videos/_casa/); aqui ficam os valores e as regras, extraídos de lá em 11/12/2026 (pauta, ramo claude/nesta-cidade, commit 8d1992f). Se o código mudar, atualize este arquivo; os valores do código vencem em caso de dúvida.",
+  "tela": {
+    "formato": "vertical 9:16 (Reels, Shorts, TikTok)",
+    "tamanho": "1080 x 1920",
+    "areaSegura": { "largura": 896, "altura": 979, "topo": 269, "nota": "medida pelo `explainroo check`; título e gráfico ficam aqui, o mascote embaixo. Esquerda/direita = 92 px de cada lado (calculado: (1080-896)/2)." },
+    "faixaDaLegenda": "em torno de safe.top + 893; selo, oferta e endereço ficam ACIMA dela",
+    "gradeBase": 8,
+    "textoMinimo": 48,
+    "escalaDeTipo": { "titulo": "100 a 150 px", "corpo": "56 a 72 px", "apoio": "36 a 44 px", "nota": "o texto que o espectador precisa ler nunca fica abaixo de 48 px; 'exemplo' e rótulos de apoio podem ir a 28-36 px" },
+    "contrasteMinimo": "3:1"
+  },
+  "fontes": {
+    "ui": "\"Segoe UI\", \"Inter\", Arial, sans-serif",
+    "mono": "\"Cascadia Mono\", Consolas, \"Courier New\", monospace",
+    "serifa-fe": "\"Instrument Serif\", \"Cormorant Garamond\", Constantia, Georgia, serif",
+    "nota": "O kit de vídeo usa fontes do sistema (renderização local no explainroo), NÃO a família da web (Space Grotesk). Instrument Serif vem com o explainroo e é só da conta @divina.cristalina."
+  },
+  "movimento": {
+    "easings": {
+      "fora": "easeOutCubic: 1 - (1-p)^3  (entradas)",
+      "volta": "easeOutBack, c1 = 1.70158  (carimbo, visto, pulinho)",
+      "suave": "easeInOutQuad  (travessias)"
+    },
+    "regra": "tudo é função pura do tempo (cada quadro sai igual em toda renderização)",
+    "gancho": {
+      "primeiroEvento": "0,3 s",
+      "segundoEvento": "1,2 s",
+      "paradoMaximo": "2 s",
+      "entrada": "tranco de 0,25 a 0,35 s, com antecipação e acomodação",
+      "som": "todo evento tem efeito sonoro (thud, whoosh, pop, ding)",
+      "cuidado": "`punch` recentra a imagem e pode cobrir o título; prefira `jolt` ou `screen: true` no título"
+    }
+  },
+  "contas": {
+    "conta-a": {
+      "nome": "@serafimweb (cibersegurança básica, para todos)",
+      "brandFundo": "#0a1224",
+      "brandAcento": "#2eb8ff",
+      "apresentador": "Serafim (mascote)",
+      "vozes": ["Gabriel (segurança)", "Leo Antonio (educativo, o das senhas)"],
+      "nota": "É o azul do mascote, não o ION da web. Ver docs/03."
+    },
+    "divina-cristalina": {
+      "nome": "@divina.cristalina (app de acolhimento espiritual)",
+      "brandFundo": "#06121a",
+      "brandAcento": "#ffe3a0",
+      "apresentador": "Alva (provisório; arquivo `luz`)",
+      "tipo": "Instrument Serif, texto dourado revelado palavra por palavra",
+      "voz": "feminina (Yasmin Alves, Giselli, Luana, Bea foram as escolhidas nas amostras)",
+      "nota": "Marca separada: NÃO usa o Serafim nem o ION."
+    },
+    "nesta-cidade": {
+      "nome": "série 'Nesta cidade…' (CyberMech + Serafim), no @serafimweb",
+      "base": "imagens REAIS do jogo (bancada do CyberMech), nunca redesenho 2D do elenco",
+      "nota": "O dono rejeitou o elenco desenhado em 2D (04/12). Só peças de interface (portas neon, letreiros) são desenhadas por cima."
+    }
+  },
+  "paletas": {
+    "kit": {
+      "nota": "videos/_casa/kit.js, COR. A chave `roxo` é HERANÇA: a paleta já foi roxa e hoje o valor é azul. Renomear quando o código for tocado.",
+      "roxo(=azul)": "#2f80ff",
+      "roxoClaro(=azul claro)": "#8fd8ff",
+      "laranja": "#ff9a3d",
+      "verde": "#2ecc71",
+      "vermelho": "#ff5c7a",
+      "amarelo": "#ffd23f",
+      "azul": "#4dabf7",
+      "branco": "#ffffff",
+      "tinta": "#0d1630",
+      "cinza": "#8a86a3",
+      "mesa": "#1f8a5b"
+    },
+    "objetos": { "AZ": "#2eb8ff", "AZ_CLARO": "#8fe3ff", "AZ_ESCURO": "#16223f" },
+    "serafimMascote": {
+      "nota": "videos/_casa/serafim.js, AZUL (valores RGB convertidos para hex)",
+      "corpo": "#267eff",
+      "mao": "#5cacff",
+      "borda": "#9ae8ff",
+      "brilho": "rgba(46,184,255,…)",
+      "olho": "#071226"
+    },
+    "alva": {
+      "nota": "videos/_casa/luz.js, LUZ",
+      "nucleo": "#fffef8",
+      "centro": "#fff3cc",
+      "meio": "#ffdf8a",
+      "borda": "#f9c552",
+      "contorno": "rgba(214,150,40,0.55)",
+      "olho": "#2c1d4f",
+      "boca": "#6a2c3a",
+      "lingua": "#ff93a3",
+      "rubor": "255,128,150"
+    },
+    "feDiaria": {
+      "nota": "videos/_casa/fe.js, FE",
+      "noite": "#06121a",
+      "noite2": "#0c2330",
+      "ouro": "#ffe3a0",
+      "ouroForte": "#f6b94a",
+      "branco": "#fff8e4",
+      "verde": "#7fd6c8",
+      "tinta": "#241608"
+    },
+    "volkov": {
+      "nota": "videos/_casa/volkov.js, VOLKOV. EM ESPERA: o dono não gostou do desenho (29/11).",
+      "pele": "#d6a283",
+      "cabelo": "#a7adb6",
+      "couro": "#6d4a30",
+      "gola": "#1b1d24",
+      "colete": "#33402f",
+      "cicatriz": "#a3534c"
+    },
+    "cidadeNeon": {
+      "nota": "videos/_casa/cidade.js, NEON: as cores DO JOGO CyberMech (.decepticons/ESTILO_ROBOS.md), para a interface desenhada combinar com a imagem real. Não é paleta da marca Serafim.",
+      "fundo": "#06080a",
+      "verde": "#39ff6a",
+      "laranja": "#ff8a1f",
+      "amarelo": "#ffe14d",
+      "alerta": "#ff2d3d",
+      "ciano": "#00e5ff",
+      "pink": "#ff2bd6",
+      "fluor": "#e8ff1a"
+    }
+  },
+  "personagens": [
+    { "id": "serafim", "papel": "mascote e narrador da conta A: reage como uma criança aprendendo", "visual": "prisma hexagonal azul 3D (ponta para cima, como o emblema), hexágono menor na frente, olhos de pílula, duas mãos flutuantes, sem asas por enquanto", "expressoes": ["normal", "curioso", "feliz", "risada", "surpreso", "duvida", "alerta", "preocupado", "pensa"], "maos": ["baixo", "aponta", "comemora", "pensa", "mostra"], "codigo": "pauta/videos/_casa/serafim.js", "estado": "em uso" },
+    { "id": "alva", "papel": "apresentadora do @divina.cristalina: ser de luz 2D", "visual": "corpo simples e brilhante, olhos de pílula e mãos flutuantes (mesma linguagem do Serafim). Sem aro de santo, sem asas, sem símbolo de uma fé só", "expressoes": ["normal", "feliz", "ri", "calma", "sono", "ternura", "acolhe", "reflexiva", "surpresa", "esperanca"], "maos": ["baixo", "peito", "junta", "abertas", "aponta", "sobe"], "codigo": "pauta/videos/_casa/luz.js", "ficha": "pauta/videos/_casa/fichas/luz.png", "estado": "em uso; nome PROVISÓRIO (nunca escrito dentro do desenho)" },
+    { "id": "volkov", "papel": "chefe de operações do Clã Serafim (Plantão)", "visual": "50 e poucos anos, cabelo e barba grisalhos, cicatriz na sobrancelha e no olho direito, jaqueta de couro, gola rulê preta, colete tático", "expressoes": ["serio", "desconfiado", "alerta", "aprova", "pensa"], "codigo": "pauta/videos/_casa/volkov.js", "ficha": "pauta/videos/_casa/fichas/volkov.png", "estado": "EM ESPERA (o dono não gostou do desenho, 29/11)" },
+    { "id": "vector-09", "papel": "o 'pai gigante' da série Nesta cidade…", "visual": "Mech de 5 m do CyberMech, amarelo de perigo, visor verde (IMAGEM REAL DO JOGO)", "codigo": "D:\\DECEPTICONS (jogo) via pauta/videos/cybermech/bancada", "estado": "em uso, só como imagem do jogo" },
+    { "id": "androide-a1", "papel": "'o pequeno' (o filho) da série", "visual": "casco branco, visor verde, mochila de baterias (IMAGEM REAL DO JOGO)", "estado": "em uso, só como imagem do jogo" },
+    { "id": "bug", "papel": "vilão/golpista: drone-mosquito de IA rebelde, minúsculo", "visual": "montado na bancada com os blocos low-poly do jogo, vermelho escuro, olho aceso, tromba de agulha, asas. NÃO existe no jogo; nome, visual e grito são da casa", "som": "voz de locutor acelerada por reamostragem (efeito 'esquilo'), grito HUSS HUSS HUSS", "estado": "em uso" }
+  ],
+  "regras": [
+    "Nada de marca, logo ou personagem de terceiros (ícones de conta são genéricos: banco, loja, conversa, nuvem).",
+    "Exemplo de dado vem sempre marcado com a etiqueta 'exemplo'.",
+    "Nunca '100% seguro', 'à prova de', 'impossível de hackear', nem 'grátis' sem o dono confirmar.",
+    "Olho do Pai só como controle parental de menores, com transparência; nunca 'espione'.",
+    "Tela final limpa: logo, nome e a legenda falada; um desenho por ideia.",
+    "Neon com bloom abaixo de ~1,2x, senão estoura e ninguém lê.",
+    "Áudio de terceiros nunca entra no MP4: escolhe-se dentro do Instagram ao publicar.",
+    "Marca nova de conta (@divina.cristalina) não herda o Serafim nem o ION.",
+    "Conteúdo religioso: a Alva não é espírito, anjo nem figura religiosa; não fala por Deus; sem comparar tradições."
+  ]
+}

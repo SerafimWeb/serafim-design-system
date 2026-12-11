@@ -1,0 +1,403 @@
+{
+  "versao": "1.0.0",
+  "data": "2026-12-11",
+  "fonte": "Camada de TEMAS: um tema por produto/superfície. Cada tema só sobrescreve os papéis que diferem; o que não aparece herda do tema padrão `serafim` (o núcleo). Gera tokens/temas.css (`[data-tema=\"id\"]`). Valores `espelho` copiam o código do produto na data indicada (o produto tem identidade própria; nada foi alterado lá). Valores `alvo` são a proposta do sistema.",
+  "papeis": [
+    {
+      "nome": "bg",
+      "desc": "fundo da página"
+    },
+    {
+      "nome": "bg-2",
+      "desc": "card / painel"
+    },
+    {
+      "nome": "bg-3",
+      "desc": "elevado / inset / ativo"
+    },
+    {
+      "nome": "border",
+      "desc": "borda padrão"
+    },
+    {
+      "nome": "fg",
+      "desc": "texto principal"
+    },
+    {
+      "nome": "fg-2",
+      "desc": "texto secundário"
+    },
+    {
+      "nome": "fg-3",
+      "desc": "texto terciário / desativado"
+    },
+    {
+      "nome": "accent",
+      "desc": "cor de marca/ênfase do produto (links, kickers, foco, destaque)"
+    },
+    {
+      "nome": "accent-2",
+      "desc": "segundo acento do produto"
+    },
+    {
+      "nome": "action",
+      "desc": "cor do botão primário (CTA)"
+    },
+    {
+      "nome": "action-on",
+      "desc": "texto sobre o botão primário"
+    },
+    {
+      "nome": "ok",
+      "desc": "sucesso"
+    },
+    {
+      "nome": "warn",
+      "desc": "aviso"
+    },
+    {
+      "nome": "bad",
+      "desc": "erro / perigo"
+    },
+    {
+      "nome": "font-display",
+      "desc": "títulos e wordmark"
+    },
+    {
+      "nome": "font-body",
+      "desc": "corpo e UI"
+    },
+    {
+      "nome": "font-mono",
+      "desc": "código, terminal, rótulos"
+    },
+    {
+      "nome": "radius",
+      "desc": "raio padrão (campos, botões)"
+    },
+    {
+      "nome": "radius-lg",
+      "desc": "raio de card/modal"
+    }
+  ],
+  "temas": [
+    {
+      "id": "serafim",
+      "nome": "Serafim · editorial e público",
+      "estado": "alvo",
+      "padrao": true,
+      "aplica": [
+        "serafim13: LandingPage, QuizSegurancaPage, ScanPublicPage, VerifyCertPage, CheckupOnboardingPage",
+        "serafimweb: familia-digital, fullspectrum, engine.html"
+      ],
+      "intencao": "Marca em modo editorial: serifa grande com ênfase em itálico, kicker mono com //, atmosfera de obsidiana. É o núcleo: os outros temas partem dele.",
+      "papeis": {
+        "bg": "var(--s-black)",
+        "bg-2": "var(--s-surface)",
+        "bg-3": "var(--s-raised)",
+        "border": "var(--s-ln2)",
+        "fg": "var(--s-text)",
+        "fg-2": "var(--s-text-3)",
+        "fg-3": "var(--s-text-4)",
+        "accent": "var(--s-ion)",
+        "accent-2": "var(--s-gold)",
+        "action": "var(--s-ion)",
+        "action-on": "var(--s-black)",
+        "ok": "var(--s-ok)",
+        "warn": "var(--s-warn)",
+        "bad": "var(--s-red)",
+        "font-display": "var(--font-serif)",
+        "font-body": "var(--font-body)",
+        "font-mono": "var(--font-mono)",
+        "radius": "var(--radius-md)",
+        "radius-lg": "var(--radius-lg)"
+      },
+      "notas": [
+        "O tokens.css v1 chama --s-green de 'CTA/estado'. Nas páginas públicas não conferi qual cor os botões usam; o padrão aqui é o ION."
+      ]
+    },
+    {
+      "id": "operacional",
+      "nome": "Serafim · operacional (apps e consoles)",
+      "estado": "alvo",
+      "aplica": [
+        "serafim13 (app interno)"
+      ],
+      "intencao": "A mesma marca em modo de trabalho: denso, mono em rótulos, verde como cor de ação, violeta para IA. Fonte de app é IBM Plex (a mesma do painel do Olho do Pai); a serifa e a Space Grotesk ficam para o modo editorial.",
+      "papeis": {
+        "bg": "var(--s-black)",
+        "bg-2": "var(--s-dark)",
+        "bg-3": "var(--s-surface)",
+        "border": "var(--s-border)",
+        "accent": "var(--s-ion)",
+        "accent-2": "var(--s-violet)",
+        "action": "var(--s-green)",
+        "action-on": "var(--s-black)",
+        "font-display": "'Fraunces', Georgia, serif",
+        "font-body": "'IBM Plex Sans', system-ui, sans-serif",
+        "font-mono": "'JetBrains Mono', monospace"
+      },
+      "notas": [
+        "Espelha serafim13: tailwind declara IBM Plex Sans / Fraunces / JetBrains Mono / Azonix, e o `--primary` é verde (162 100% 50% = #00ffb3).",
+        "O app hoje usa #00ffb3 (primary), #00eaff (neon-cyan) e #05080f (fundo); o tema os encosta nos tokens do núcleo (s-green, s-ion, s-black). Isso muda levemente o tom; está em docs/05 como DECIDIR."
+      ]
+    },
+    {
+      "id": "neon-verde",
+      "nome": "Serafim · neon verde (home e Cyber Range)",
+      "estado": "espelho",
+      "aplica": [
+        "serafimweb/index.html (home)",
+        "SERAFIMCYBERSIMULATOR/frontend (Cyber Range)"
+      ],
+      "intencao": "A primeira geração do \"Branding SERAFIM13\" (o cabeçalho do style.css do Range diz: Azonix · JetBrains Mono · Outfit, neon verde #00ff9d sobre #020203). Preto quase puro, verde neon como cor da marca. Ainda é a cara da home; não achei documento que a declare canônica ou obsoleta.",
+      "papeis": {
+        "bg": "#020203",
+        "bg-2": "#05080f",
+        "border": "rgba(0,255,157,.20)",
+        "fg": "#d4ecff",
+        "fg-2": "#5a7a92",
+        "fg-3": "#5a7a92",
+        "accent": "#00ff9d",
+        "accent-2": "#00a8ff",
+        "action": "#00ff9d",
+        "action-on": "#020203",
+        "ok": "#00ff9d",
+        "warn": "#ffd700",
+        "bad": "#ff3366",
+        "font-display": "'Azonix', 'Outfit', sans-serif",
+        "font-body": "'Outfit', system-ui, sans-serif",
+        "font-mono": "'JetBrains Mono', ui-monospace, monospace",
+        "radius": "6px",
+        "radius-lg": "8px"
+      },
+      "extras": {
+        "ciano": "#00e5ff",
+        "roxo": "#a855f7",
+        "laranja": "#ff9f43",
+        "rosa": "#ff1744"
+      },
+      "notas": [
+        "Espelha SERAFIMCYBERSIMULATOR/frontend/src/style.css (:root). A home (serafimweb/index.html) tem o mesmo conjunto com fundo #020202, texto #fff e raio 4px.",
+        "É a segunda candidata a \"modo operacional\" da marca: decisão do dono em docs/05 (home e Range ficam neon verde, ou migram para o operacional/ION)."
+      ]
+    },
+    {
+      "id": "sterm",
+      "nome": "STERM · Bug Bounty (time RED)",
+      "estado": "espelho",
+      "aplica": [
+        "sterm-1 (serafimweb.com/sterm)"
+      ],
+      "intencao": "Plataforma de bug bounty, lado ofensivo: preto puro, vermelho do time RED como cor primária, quinas retas, escala de severidade (crítico a informativo).",
+      "papeis": {
+        "bg": "#000000",
+        "bg-2": "#040506",
+        "border": "#21242c",
+        "fg": "#f1f5f9",
+        "fg-2": "#7588a3",
+        "fg-3": "#7588a3",
+        "accent": "#e83030",
+        "accent-2": "#8033cc",
+        "action": "#e83030",
+        "action-on": "#f8fafc",
+        "ok": "#22c365",
+        "warn": "#f9bc06",
+        "bad": "#e23636",
+        "font-display": "'Inter', system-ui, sans-serif",
+        "font-body": "'Inter', system-ui, sans-serif",
+        "font-mono": "'JetBrains Mono', 'Fira Code', monospace",
+        "radius": "0px",
+        "radius-lg": "0px"
+      },
+      "extras": {
+        "severidade-critica": "#ee2b2b",
+        "severidade-alta": "#f97a1f",
+        "severidade-media": "#f9bc06",
+        "severidade-baixa": "#3c8cdd",
+        "severidade-info": "#7588a3",
+        "time-azul": "#3c8cdd"
+      },
+      "notas": [
+        "Espelha sterm-1/src/index.css (HSL convertido para hex por mim): primary 0 80% 55%, secondary 270 60% 50%, blueteam 210 70% 55%, radius 0rem, fontes de sterm-1/tailwind.config.ts.",
+        "O núcleo tem o vermelho do time RED em #ff3b4a (s-red-team); o STERM usa #e83030. Alinhar é decisão do dono (docs/05).",
+        "O comentário do próprio CSS chama isto de 'Design System' e diz 'Cyberpunk/Hacker aesthetic with neon accents'."
+      ]
+    },
+    {
+      "id": "olho-do-pai",
+      "nome": "Olho do Pai · painel e app",
+      "estado": "espelho",
+      "aplica": [
+        "ODPv9/web (dashboard.html, login.html)",
+        "ODPv9/android (themes.xml: colorPrimary #00d4ff, windowBackground #07090f)"
+      ],
+      "intencao": "Operacional calmo para pais: o mesmo preto-azulado e o mesmo ciano neon da plataforma, mas com IBM Plex, quinas pequenas e tom de sossego (o COPY.md: 'o pai não compra pânico, compra sossego').",
+      "papeis": {
+        "bg": "#07090f",
+        "bg-2": "#0b0e17",
+        "bg-3": "#0f1320",
+        "border": "#1c2438",
+        "fg": "#e8edf5",
+        "fg-2": "#8898b0",
+        "fg-3": "#4a5870",
+        "accent": "#00d4ff",
+        "accent-2": "#7c3aed",
+        "action": "#00d4ff",
+        "action-on": "#07090f",
+        "ok": "#00ff88",
+        "warn": "#ffa820",
+        "bad": "#ff3b5c",
+        "font-display": "'Azonix', 'IBM Plex Mono', monospace",
+        "font-body": "'IBM Plex Sans', system-ui, sans-serif",
+        "font-mono": "'IBM Plex Mono', monospace",
+        "radius": "4px",
+        "radius-lg": "6px"
+      },
+      "extras": {
+        "roxo": "#b04dff",
+        "laranja": "#ff6b35",
+        "ciano-2": "#00a8cc"
+      },
+      "notas": [
+        "Espelha ODPv9/web/dashboard.html (:root) e o themes.xml do Android (primary #00d4ff, secondary #00ff88, fundo #07090f).",
+        "A LANDING (serafimweb/olho-do-pai.html) usa uma variante: rampa ink #020509→#131d30, violeta #7c3aed, verde #00e87a, texto #f0f4ff/#a8b8d0, Inter + JetBrains Mono. O painel usa IBM Plex. Duas fontes para o mesmo produto: ver docs/05.",
+        "Dentro do CYBERMECH os anúncios do Olho do Pai usam a cor de acento de cada anúncio (laranja, azul, verde-limão, magenta, ciano), não o ciano do produto."
+      ]
+    },
+    {
+      "id": "olho-da-mae",
+      "nome": "Olho do Pai · variante 'mãe' (landing)",
+      "estado": "espelho",
+      "aplica": [
+        "ODPv9/web/landing-mae.html"
+      ],
+      "intencao": "Mesma estrutura da landing do Olho do Pai, com rosa no lugar do ciano. Existe como página; não verifiquei se está no ar.",
+      "papeis": {
+        "bg": "#04080f",
+        "bg-2": "#070d18",
+        "bg-3": "#0d1526",
+        "border": "rgba(255,255,255,.06)",
+        "fg": "#f0f4ff",
+        "fg-2": "#a8b8d0",
+        "fg-3": "#4a5c78",
+        "accent": "#ff2975",
+        "accent-2": "#c026d3",
+        "action": "#ff2975",
+        "ok": "#00e87a",
+        "warn": "#ffb020",
+        "font-display": "'Azonix', 'JetBrains Mono', monospace",
+        "font-body": "'Inter', system-ui, sans-serif",
+        "font-mono": "'JetBrains Mono', monospace"
+      },
+      "extras": {
+        "rosa-claro": "#ff6b9d"
+      },
+      "notas": [
+        "Espelha o :root de landing-mae.html."
+      ]
+    },
+    {
+      "id": "cybermech-jogo",
+      "nome": "CYBERMECH · HUD do jogo (neon tático)",
+      "estado": "espelho",
+      "aplica": [
+        "D:\\DECEPTICONS client/src/styles.css (HUD, menus de partida)"
+      ],
+      "intencao": "Terminal tático: verde neon é SEMPRE o jogador, vermelho são as IAs rebeldes, laranja é fogo, ciano são aliados. Rótulos curtos em CAIXA ALTA, colchetes, separador // (a mesma gramática de terminal da plataforma). Regra do dono: nunca só azul e roxo.",
+      "papeis": {
+        "bg": "#06080a",
+        "bg-2": "#0b0d10",
+        "bg-3": "#121519",
+        "border": "rgba(57,255,106,.2)",
+        "fg": "#eef2e8",
+        "fg-2": "#7f9c86",
+        "fg-3": "#7f9c86",
+        "accent": "#39ff6a",
+        "accent-2": "#00e5ff",
+        "action": "#39ff6a",
+        "action-on": "#06080a",
+        "ok": "#39ff6a",
+        "warn": "#ffe14d",
+        "bad": "#ff2d3d",
+        "font-display": "'Consolas', 'Courier New', monospace",
+        "font-body": "'Consolas', 'Courier New', monospace",
+        "font-mono": "'JetBrains Mono', Consolas, 'Courier New', monospace",
+        "radius": "4px",
+        "radius-lg": "8px"
+      },
+      "extras": {
+        "quente": "#ff8a1f",
+        "jogador": "#39ff6a",
+        "ia-rebelde": "#ff2d3d",
+        "aliado": "#00e5ff"
+      },
+      "notas": [
+        "Espelha client/src/styles.css (:root). Sem webfont no jogo (IDENTITY): as fontes são as do sistema; JetBrains Mono só vale se instalada.",
+        "O próprio styles.css tem um bloco `--ds-*` (painel de desempenho) que diz 'design system Serafim': giz #e4e1da, ok #34d399, warn #fbbf24, bad #ef4444, que são os tokens do DS de maio. É a marca da ligação do jogo com a casa."
+      ]
+    },
+    {
+      "id": "cybermech-sala",
+      "nome": "CYBERMECH · sala de comando (Esquadrão, Campanha, Hangar, Config)",
+      "estado": "espelho",
+      "aplica": [
+        "D:\\DECEPTICONS client/src/styles.css (#squad-modal, #campanha-modal, #settings-modal; barras do Hangar)"
+      ],
+      "intencao": "A janela fora de combate: azul holográfico, Bahnschrift, a ação principal em laranja. Criada porque o terminal verde 'não era coeso' com a sala (P349).",
+      "papeis": {
+        "bg": "#04101c",
+        "bg-2": "rgba(4,14,26,.92)",
+        "fg": "#eef2e8",
+        "fg-2": "#87a9c2",
+        "fg-3": "#87a9c2",
+        "accent": "#3fe6ff",
+        "accent-2": "#ffc43d",
+        "action": "#ff8a1f",
+        "action-on": "#06080a",
+        "warn": "#ffc43d",
+        "bad": "#ff5a5a",
+        "font-display": "Bahnschrift, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif",
+        "font-body": "Bahnschrift, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+      },
+      "notas": [
+        "Espelha o bloco de #squad-modal / #campanha-modal / #settings-modal."
+      ]
+    },
+    {
+      "id": "cybermech-site",
+      "nome": "CYBERMECH · site público (âmbar industrial)",
+      "estado": "espelho",
+      "aplica": [
+        "cybermech.online (landing, oficina, sala de controle)"
+      ],
+      "intencao": "Portal de jogo independente: preto industrial, o âmbar é a cor de identidade e de ação, Chakra Petch + Barlow, a foto do Mech é a protagonista. Proíbe fonte monoespaçada e aparência de terminal. O documento DESIGN_SYSTEM_SITE.md é a fonte única; o jogo NÃO o segue.",
+      "papeis": {
+        "bg": "#090b0f",
+        "bg-2": "#11161c",
+        "bg-3": "#14191f",
+        "fg": "#d7dce1",
+        "fg-2": "#97a1ac",
+        "fg-3": "#7d8996",
+        "accent": "#ffd000",
+        "accent-2": "#35c8ff",
+        "action": "#ffd000",
+        "ok": "#5dff8a",
+        "font-display": "'Chakra Petch', system-ui, sans-serif",
+        "font-body": "'Barlow', system-ui, sans-serif",
+        "font-mono": "'Barlow', system-ui, sans-serif",
+        "radius": "0px",
+        "radius-lg": "0px"
+      },
+      "extras": {
+        "osso": "#f4f4f1",
+        "aco": "#89929e"
+      },
+      "notas": [
+        "Espelha D:\\DECEPTICONS\\.decepticons\\DESIGN_SYSTEM_SITE.md §2-§3. No site, azul (#35c8ff) é só telemetria e verde (#5dff8a) só estado positivo; o âmbar é a marca.",
+        "font-mono = Barlow de propósito: o site proíbe monoespaçada.",
+        "O raio 0 é INFERIDO (painel de canto cortado, botão em paralelogramo); o documento não cita raio. Confirmar."
+      ]
+    }
+  ]
+}

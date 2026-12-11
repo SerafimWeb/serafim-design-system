@@ -1,0 +1,45 @@
+/* ============================================================
+   SERAFIM · ALIASES CURTOS (páginas estáticas)
+   GERADO por scripts/gerar.mjs a partir de tokens/tokens.json (v2.0.0, 2026-12-11).
+   NÃO EDITE À MÃO: mude o JSON e rode `node scripts/gerar.mjs`.
+   ============================================================ */
+/* Nomes curtos do Sistema Visual de 22/06/2026 (--ob, --ion, --chalk...), apontando para os tokens canônicos.
+   Use SÓ em HTML estático (como serafimweb/familia-digital). Em app, prefira os nomes --s-*. */
+
+:root {
+  --ob:      var(--s-black);
+  --ob2:     var(--s-dark);
+  --ob3:     var(--s-surface);
+  --ob4:     var(--s-raised);
+  --ob5:     var(--s-border);
+  --chalk:   var(--s-text);
+  --c1:      var(--s-text-2);
+  --c2:      var(--s-text-3);
+  --c3:      var(--s-text-4);
+  --c4:      var(--s-muted);
+  --ion:     var(--s-ion);
+  --ion2:    var(--s-ion2);
+  --ion3:    var(--s-ion3);
+  --iong:    var(--s-ion-ghost);
+  --ionglow: var(--s-ion-glow);
+  --red:     var(--s-red-team);
+  --redg:    var(--s-red-team-g);
+  --blue:    var(--s-blue-team);
+  --blueg:   var(--s-blue-team-g);
+  --green:   var(--s-green-team);
+  --greeng:  var(--s-green-team-g);
+  --gold:    var(--s-gold-team);
+  --goldg:   var(--s-gold-team-g);
+  --wred:    var(--s-wred);
+  --wredg:   var(--s-wred-g);
+  --term:    var(--s-term);
+  --term2:   var(--s-term2);
+  --termg:   var(--s-term-glow);
+  --ln:      var(--s-ln);
+  --ln2:     var(--s-ln2);
+  --ln3:     var(--s-ln3);
+  --faz:     var(--font-azonix);
+  --fs:      var(--font-serif);
+  --fb:      var(--font-body);
+  --fm:      var(--font-mono);
+}

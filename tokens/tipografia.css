@@ -1,0 +1,47 @@
+/* ============================================================
+   SERAFIM · ESCALA TIPOGRÁFICA SEMÂNTICA (v2)
+   Escrito à mão (não é gerado). Depende de tokens.css.
+   Herdada de colors_and_type.css (DS de maio/2026), com a ênfase
+   trocada do azul #60a5fa para o ÍON canônico.
+   Carregue as fontes (Google Fonts: Cormorant Garamond 300/400 + itálico,
+   Space Grotesk 300-600, JetBrains Mono 400/500) e o @font-face da Azonix
+   (assets/fonts/Azonix.otf) no projeto que consumir isto.
+   ============================================================ */
+
+.ds-wordmark {            /* SERAFIM / SERAFIM WEB */
+  font-family: var(--font-azonix);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.ds-h1 {
+  font-family: var(--font-serif); font-weight: 300;
+  font-size: clamp(3rem, 7vw, 6.5rem); line-height: 1; letter-spacing: -.015em;
+}
+.ds-h2 {
+  font-family: var(--font-serif); font-weight: 300;
+  font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.15;
+}
+.ds-h3 {
+  font-family: var(--font-serif); font-weight: 300;
+  font-size: 1.8rem; line-height: 1.2;
+}
+.ds-h1 em, .ds-h2 em, .ds-h3 em { font-style: italic; color: var(--s-ion2); }
+
+.ds-kicker {              /* // comentário de seção */
+  font-family: var(--font-mono); font-size: 10px; letter-spacing: .18em;
+  text-transform: uppercase; color: var(--s-ion);
+}
+.ds-label {               /* rótulo mono discreto */
+  font-family: var(--font-mono); font-size: 10px; letter-spacing: .1em; color: var(--s-text-4);
+}
+.ds-p {
+  font-family: var(--font-body); font-weight: 300;
+  font-size: .95rem; line-height: 1.8; color: var(--s-text-3);
+}
+.ds-body {
+  font-family: var(--font-body); font-weight: 300; line-height: 1.6; color: var(--s-text);
+}
+.ds-code {
+  font-family: var(--font-mono); font-size: 12.5px; line-height: 2; color: var(--s-text-3);
+}

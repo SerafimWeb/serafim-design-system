@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SERAFIM · Design System</title>
+<meta name="theme-color" content="#06070d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Fraunces:wght@400;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens/tokens.css">
+<link rel="stylesheet" href="tokens/temas.css">
+<link rel="stylesheet" href="tokens/tipografia.css">
+<style>
+@font-face{font-family:'Azonix';src:url('assets/fonts/Azonix.otf') format('opentype');font-display:swap}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--t-bg);color:var(--t-fg);font-family:var(--t-font-body);font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--s-ion);text-decoration:none}
+a:hover{color:var(--s-ion2)}
+code{font-family:var(--font-mono);font-size:.85em;color:var(--s-ion2);background:var(--s-ion-ghost);padding:1px 6px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+header.top{position:sticky;top:0;z-index:10;background:rgba(6,7,13,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--s-ln2)}
+header.top .wrap{display:flex;align-items:center;gap:22px;height:60px}
+header.top img{height:34px}
+.wm{font-family:var(--font-azonix);letter-spacing:.06em;font-size:15px;color:var(--s-text)}
+nav{margin-left:auto;display:flex;gap:18px;font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+nav a{color:var(--s-text-3)}nav a:hover{color:var(--s-ion)}
+section{padding:72px 0 8px}
+.k{font-family:var(--font-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--s-ion);margin-bottom:12px}
+h1{font-family:var(--font-serif);font-weight:300;font-size:clamp(2.6rem,6vw,5rem);line-height:1;letter-spacing:-.015em}
+h1 em,h2 em{font-style:italic;color:var(--s-ion2)}
+h2{font-family:var(--font-serif);font-weight:300;font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.15;margin-bottom:10px}
+.lede{color:var(--s-text-3);max-width:760px;font-size:1.02rem;line-height:1.75;margin:14px 0 0}
+.tabela{width:100%;border-collapse:collapse;font-size:13px;margin-top:22px}
+.tabela th{font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--s-text-4);text-align:left;padding:8px 10px;border-bottom:1px solid var(--s-ln3)}
+.tabela td{padding:9px 10px;border-bottom:1px solid var(--s-ln);vertical-align:top;color:var(--s-text-2)}
+.chip{display:inline-block;font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:99px;border:1px solid var(--s-ln3);color:var(--s-text-3)}
+.chip.alvo{color:var(--s-ion);border-color:rgba(47,212,238,.4)}
+.chip.espelho{color:var(--s-gold2);border-color:rgba(201,160,74,.4)}
+.chip.manter{color:var(--s-term);border-color:rgba(62,224,127,.4)}
+.chip.decidir{color:var(--s-warn);border-color:rgba(245,158,11,.5)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;border:1px solid rgba(255,255,255,.2);vertical-align:-1px;margin-right:6px}
+
+/* arquitetura */
+.arq{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.arq .c{border:1px solid var(--s-ln2);border-radius:12px;padding:18px;background:var(--s-surface)}
+.arq .c b{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--s-ion)}
+.arq .c p{font-size:13px;color:var(--s-text-3);margin-top:8px;line-height:1.65}
+@media(max-width:800px){.arq{grid-template-columns:1fr}}
+
+/* temas */
+.temas{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px;margin-top:28px}
+.tema{border:1px solid var(--s-ln2);border-radius:14px;overflow:hidden;background:var(--s-dark)}
+.tema .meta{padding:14px 16px 12px}
+.tema .meta h3{font-size:15px;font-weight:500;color:var(--s-text);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.tema .meta p{font-size:12.5px;color:var(--s-text-3);margin-top:6px;line-height:1.6}
+.tema .meta .ap{font-family:var(--font-mono);font-size:10.5px;color:var(--s-text-4);margin-top:8px;line-height:1.7}
+.amostra{background:var(--t-bg);color:var(--t-fg);font-family:var(--t-font-body);padding:22px 18px 20px;border-top:1px solid var(--s-ln2)}
+.amostra .kk{font-family:var(--t-font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--t-accent)}
+.amostra .tt{font-family:var(--t-font-display);font-size:26px;line-height:1.15;margin:8px 0 6px;font-weight:400}
+.amostra .tt em{font-style:italic;color:var(--t-accent)}
+.amostra .pp{font-size:13px;color:var(--t-fg-2);line-height:1.65}
+.amostra .card{margin-top:14px;background:var(--t-bg-2);border:1px solid var(--t-border);border-radius:var(--t-radius-lg);padding:12px 14px;font-family:var(--t-font-mono);font-size:12px;color:var(--t-fg-2)}
+.amostra .card .p{color:var(--t-accent)}
+.amostra .btns{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.amostra .b1{background:var(--t-action);color:var(--t-action-on);border:0;border-radius:var(--t-radius);padding:8px 14px;font:600 12px var(--t-font-body);letter-spacing:.02em}
+.amostra .b2{background:transparent;color:var(--t-fg);border:1px solid var(--t-border);border-radius:var(--t-radius);padding:8px 14px;font:500 12px var(--t-font-body)}
+.amostra .st{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.amostra .st span{font-family:var(--t-font-mono);font-size:10px;padding:2px 8px;border-radius:var(--t-radius);border:1px solid currentColor}
+.amostra .st .ok{color:var(--t-ok)}.amostra .st .wn{color:var(--t-warn)}.amostra .st .bd{color:var(--t-bad)}.amostra .st .a2{color:var(--t-accent-2)}
+.amostra .rampa{display:flex;margin-top:14px;border-radius:6px;overflow:hidden;height:14px}
+.amostra .rampa i{flex:1}
+
+/* cores */
+.grupo{margin-top:30px}
+.grupo h4{font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--s-text-3);margin-bottom:10px;font-weight:500}
+.sws{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:10px}
+.s{border:1px solid var(--s-ln2);border-radius:10px;overflow:hidden;background:var(--s-surface)}
+.s .cor{height:52px;border-bottom:1px solid var(--s-ln2);background-image:linear-gradient(45deg,#222 25%,transparent 25%,transparent 75%,#222 75%),linear-gradient(45deg,#222 25%,transparent 25%,transparent 75%,#222 75%);background-size:10px 10px;background-position:0 0,5px 5px;position:relative}
+.s .cor i{position:absolute;inset:0}
+.s .tx{padding:7px 9px;font-family:var(--font-mono);font-size:10.5px;line-height:1.5}
+.s .tx b{color:var(--s-text);font-weight:500;display:block}
+.s .tx span{color:var(--s-text-4);display:block}
+.s .tx em{color:var(--s-text-3);font-style:normal;display:block;font-family:var(--font-body);font-size:11px;margin-top:2px}
+
+/* tipografia */
+.tipos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:24px}
+.tipo{border:1px solid var(--s-ln2);border-radius:12px;padding:16px;background:var(--s-surface)}
+.tipo .n{font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;color:var(--s-text-4);text-transform:uppercase}
+.tipo .a{font-size:30px;line-height:1.2;margin:8px 0;color:var(--s-text)}
+.tipo p{font-size:12px;color:var(--s-text-3)}
+
+/* vídeo */
+.video{display:grid;grid-template-columns:300px 1fr;gap:30px;margin-top:26px;align-items:start}
+@media(max-width:820px){.video{grid-template-columns:1fr}}
+.tela{position:relative;width:270px;height:480px;border:1px solid var(--s-ln3);border-radius:10px;background:linear-gradient(180deg,#0a1224,#0d1630);overflow:hidden;margin:0 auto}
+.tela .z{position:absolute;font-family:var(--font-mono);font-size:9px;letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;justify-content:center;text-align:center;padding:4px}
+.tela .seg{left:23px;top:67px;width:224px;height:245px;border:1px dashed var(--s-ion);color:var(--s-ion);background:rgba(47,212,238,.06)}
+.tela .leg{left:23px;top:290px;width:224px;height:34px;background:rgba(255,255,255,.07);color:var(--s-text-3);border-radius:6px}
+.tela .mas{left:85px;top:345px;width:100px;height:100px;color:#2eb8ff;border-radius:50%;background:radial-gradient(circle,rgba(46,184,255,.28),transparent 70%)}
+.tela .top{left:0;top:0;width:270px;height:67px;color:var(--s-text-4);background:repeating-linear-gradient(135deg,rgba(255,255,255,.04) 0 6px,transparent 6px 12px)}
+.regras{list-style:none;display:grid;gap:8px;margin-top:6px}
+.regras li{font-size:13px;color:var(--s-text-2);padding-left:16px;position:relative;line-height:1.6}
+.regras li::before{content:'//';position:absolute;left:0;color:var(--s-ion);font-family:var(--font-mono);font-size:10px;top:3px}
+footer{padding:60px 0 80px;color:var(--s-text-4);font-family:var(--font-mono);font-size:11px;letter-spacing:.06em}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <img src="assets/serafim-emblem.png" alt="Emblema Serafim">
+  <span class="wm">SERAFIM · DESIGN SYSTEM</span>
+  <nav><a href="#arq">Arquitetura</a><a href="#temas">Temas</a><a href="#cores">Núcleo</a><a href="#tipo">Tipografia</a><a href="#video">Vídeo</a><a href="#deriva">Deriva</a></nav>
+</div></header>
+
+<main class="wrap">
+  <section style="padding-top:64px">
+    <div class="k">// núcleo + temas · v<span id="ver"></span></div>
+    <h1>Uma casa, <em>vários produtos.</em></h1>
+    <p class="lede">O Serafim é o núcleo. O Olho do Pai, o STERM e o CYBERMECH são derivados: herdam a base (preto-azulado, tipografia, gramática de terminal, status, voz honesta) e trocam o que dá identidade própria. Esta página é gerada dos arquivos em <code>tokens/</code>; nada aqui é digitado à mão.</p>
+  </section>
+
+  <section id="arq">
+    <div class="k">// arquitetura</div>
+    <h2>Três camadas, <em>uma fonte.</em></h2>
+    <div class="arq">
+      <div class="c"><b>1 · Primitivos</b><p><code>--s-*</code> em <code>tokens.css</code>. A paleta e a tipografia da casa (obsidiana, giz, ÍON, os quatro times, terminal, áureo). Compatível com o <code>tokens.css</code> v1.0 do serafim13.</p></div>
+      <div class="c"><b>2 · Papéis</b><p><code>--t-*</code> em <code>temas.css</code>. Fundo, texto, acento, ação, status, fontes, raio. É o que os componentes usam, nunca o primitivo direto.</p></div>
+      <div class="c"><b>3 · Temas</b><p><code>data-tema="olho-do-pai"</code> troca os papéis de uma árvore inteira. O tema <code>serafim</code> é o padrão; os demais só sobrescrevem o que diferem.</p></div>
+    </div>
+  </section>
+
+  <section id="temas">
+    <div class="k">// temas</div>
+    <h2>O mesmo componente, <em>cada produto.</em></h2>
+    <p class="lede"><span class="chip alvo">alvo</span> é a proposta do sistema. <span class="chip espelho">espelho</span> copia o que o produto usa hoje (o produto tem identidade própria; nada foi alterado lá).</p>
+    <div class="temas" id="gradeTemas"></div>
+  </section>
+
+  <section id="cores">
+    <div class="k">// núcleo</div>
+    <h2>Cores <em>primitivas.</em></h2>
+    <p class="lede">Os valores do ÍON canônico. Clique num bloco para copiar o hex.</p>
+    <div id="gruposCores"></div>
+  </section>
+
+  <section id="tipo">
+    <div class="k">// tipografia</div>
+    <h2>Duas vozes: <em>marca e trabalho.</em></h2>
+    <p class="lede">Modo editorial (marca, páginas públicas): Cormorant + Space Grotesk. Modo operacional (apps): IBM Plex + Fraunces. Mono em rótulos nos dois. Azonix só no wordmark.</p>
+    <div class="tipos">
+      <div class="tipo"><div class="n">Cormorant Garamond · 300 · títulos</div><div class="a" style="font-family:var(--font-serif);font-weight:300;font-size:36px">Quanto do seu site está <em style="color:var(--s-ion2)">exposto?</em></div><p>Itálico para a ênfase. Núcleo editorial.</p></div>
+      <div class="tipo"><div class="n">Space Grotesk · 300–600 · corpo</div><div class="a" style="font-family:var(--font-body);font-weight:300;font-size:22px">Diagnóstico em quatro níveis, do passivo ao pentest assistido.</div><p>Corpo e UI do modo editorial.</p></div>
+      <div class="tipo"><div class="n">IBM Plex Sans · operacional</div><div class="a" style="font-family:'IBM Plex Sans';font-weight:400;font-size:22px">Último sinal há 4 min · bateria 63%</div><p>serafim13 (app) e painel do Olho do Pai.</p></div>
+      <div class="tipo"><div class="n">JetBrains Mono · rótulos e terminal</div><div class="a" style="font-family:var(--font-mono);font-size:15px;color:var(--s-term)">$ scan --nivel N1 --alvo exemplo.com.br<br><span style="color:var(--s-ion)">// resultado</span></div><p>Prefixo <code>//</code> e CAIXA ALTA em kickers.</p></div>
+      <div class="tipo"><div class="n">Azonix · wordmark</div><div class="a" style="font-family:var(--font-azonix);font-size:26px;letter-spacing:.06em">SERAFIM WEB</div><p>Só marca e números de destaque. Licença a conferir.</p></div>
+      <div class="tipo"><div class="n">Fraunces · display do app</div><div class="a" style="font-family:'Fraunces';font-size:26px">Painel de operações</div><p>Declarada no tailwind do serafim13.</p></div>
+    </div>
+  </section>
+
+  <section id="video">
+    <div class="k">// vídeo</div>
+    <h2>A camada de <em>vídeo curto.</em></h2>
+    <p class="lede">Extraída do Pauta (<code>videos/_casa/</code>). Valores em <code>tokens/video.json</code>; personagens e regras em <code>docs/03</code>.</p>
+    <div class="video">
+      <div>
+        <div class="tela" id="tela" aria-label="Diagrama da tela 1080x1920 a 25%">
+          <div class="z top">fora da área segura (topo da plataforma)</div>
+          <div class="z seg">título e gráfico<br>896 × 979 px</div>
+          <div class="z leg">faixa da legenda</div>
+          <div class="z mas">mascote<br>embaixo</div>
+        </div>
+        <p style="text-align:center;font-family:var(--font-mono);font-size:10px;color:var(--s-text-4);margin-top:8px">1080 × 1920 a 25% · área segura a partir de y = 269</p>
+      </div>
+      <div>
+        <ul class="regras" id="regrasVideo"></ul>
+        <table class="tabela" id="persTab"><thead><tr><th>Personagem</th><th>Papel</th><th>Estado</th></tr></thead><tbody></tbody></table>
+      </div>
+    </div>
+  </section>
+
+  <section id="deriva">
+    <div class="k">// deriva</div>
+    <h2>Onde o valor <em>saiu do núcleo.</em></h2>
+    <p class="lede">Cada valor de marca encontrado em uso e para onde deve ir. <span class="chip manter">manter</span> não é desvio (é outra marca ou o jogo). <span class="chip decidir">decidir</span> espera o dono. Fonte: <code>tokens/legado.json</code>.</p>
+    <div id="deriva-corpo"></div>
+  </section>
+</main>
+<footer><div class="wrap">SERAFIM · DESIGN SYSTEM · gerado de tokens/*.json · <span id="data"></span></div></footer>
+
+<script src="tokens/dados.js"></script>
+<script>
+(function(){
+  var D = window.SERAFIM_DS;
+  if(!D){document.body.insertAdjacentHTML('afterbegin','<p style="padding:30px;color:#fff">Faltou tokens/dados.js. Rode: node scripts/gerar.mjs</p>');return;}
+  var $ = function(s){return document.querySelector(s)};
+  function el(tag, cls, txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+  $('#ver').textContent = D.tokens.versao; $('#data').textContent = D.tokens.data;
+
+  /* temas */
+  var grade = $('#gradeTemas');
+  D.temas.temas.forEach(function(t){
+    var card = el('div','tema');
+    var meta = el('div','meta');
+    var h = el('h3',null,t.nome); h.appendChild(el('span','chip '+t.estado,t.estado));
+    meta.appendChild(h); meta.appendChild(el('p',null,t.intencao));
+    meta.appendChild(el('div','ap','aplica: '+t.aplica.join(' · ')));
+    card.appendChild(meta);
+    var a = el('div','amostra'); a.setAttribute('data-tema',t.id);
+    a.appendChild(el('div','kk','// '+t.id.replace(/-/g,' ')));
+    var tt = el('div','tt'); tt.appendChild(document.createTextNode('Saiba onde está, ')); tt.appendChild(el('em',null,'agora.')); a.appendChild(tt);
+    a.appendChild(el('div','pp','Texto de apoio no tom do produto. Rótulos curtos, números reais, nada inventado.'));
+    var c = el('div','card'); c.innerHTML = '<span class="p">$</span> status --ultimo-sinal<br>// 14:32 · bateria 63%'; a.appendChild(c);
+    var b = el('div','btns'); b.appendChild(el('button','b1','Ação principal')); b.appendChild(el('button','b2','Secundária')); a.appendChild(b);
+    var st = el('div','st'); [['ok','ok'],['wn','aviso'],['bd','erro'],['a2','destaque']].forEach(function(x){st.appendChild(el('span',x[0],x[1]))}); a.appendChild(st);
+    var r = el('div','rampa'); ['--t-bg','--t-bg-2','--t-bg-3','--t-accent','--t-accent-2','--t-ok','--t-warn','--t-bad'].forEach(function(v){var i=el('i');i.style.background='var('+v+')';r.appendChild(i)}); a.appendChild(r);
+    card.appendChild(a); grade.appendChild(card);
+  });
+
+  /* cores */
+  var gc = $('#gruposCores');
+  var naoCor = /^(font-|radius|max-width|ease|dur|s-shadow|s-glow|s-gradient)/;
+  D.tokens.grupos.forEach(function(g){
+    if (g.tokens.every(function(t){return naoCor.test(t.nome)})) return;
+    var gr = el('div','grupo'); gr.appendChild(el('h4',null,g.titulo));
+    var ws = el('div','sws');
+    g.tokens.forEach(function(t){
+      if (naoCor.test(t.nome)) return;
+      var s = el('div','s'); s.title='clique para copiar';
+      var cor = el('div','cor'); var i = el('i'); i.style.background='var(--'+t.nome+')'; cor.appendChild(i); s.appendChild(cor);
+      var tx = el('div','tx'); tx.appendChild(el('b',null,'--'+t.nome)); tx.appendChild(el('span',null,t.valor+(t.curto?'  ·  --'+t.curto:'')));
+      if(t.nota) tx.appendChild(el('em',null,t.nota));
+      s.appendChild(tx);
+      s.addEventListener('click',function(){var v=getComputedStyle(document.documentElement).getPropertyValue('--'+t.nome).trim()||t.valor; if(navigator.clipboard) navigator.clipboard.writeText(v)});
+      ws.appendChild(s);
+    });
+    gr.appendChild(ws); gc.appendChild(gr);
+  });
+
+  /* vídeo */
+  var rv = $('#regrasVideo'); D.video.regras.forEach(function(r){rv.appendChild(el('li',null,r))});
+  var tb = $('#persTab tbody');
+  D.video.personagens.forEach(function(p){var tr=el('tr'); tr.appendChild(el('td',null,p.id)); tr.appendChild(el('td',null,p.papel)); tr.appendChild(el('td',null,p.estado)); tb.appendChild(tr)});
+
+  /* deriva */
+  var dv = $('#deriva-corpo');
+  D.legado.papeis.forEach(function(p){
+    var gr = el('div','grupo'); gr.appendChild(el('h4',null,p.papel+'  →  canônico: '+p.canonico));
+    var tab = el('table','tabela'); tab.innerHTML='<thead><tr><th>Valor</th><th>Onde</th><th>Destino</th><th>Nota</th></tr></thead>';
+    var tbd = el('tbody');
+    p.achados.forEach(function(a){
+      var tr = el('tr'); var td = el('td'); var m = /#[0-9a-fA-F]{6}/.exec(a.valor);
+      if(m){var sw=el('span','sw'); sw.style.background=m[0]; td.appendChild(sw)}
+      td.appendChild(document.createTextNode(a.valor)); tr.appendChild(td);
+      tr.appendChild(el('td',null,a.onde.join(' · ')));
+      var d = el('td'); var cls = a.destino==='manter'?'manter':a.destino==='DECIDIR'?'decidir':'alvo'; d.appendChild(el('span','chip '+cls,a.destino)); tr.appendChild(d);
+      tr.appendChild(el('td',null,a.nota||'')); tbd.appendChild(tr);
+    });
+    tab.appendChild(tbd); gr.appendChild(tab); dv.appendChild(gr);
+  });
+})();
+</script>
+</body>
+</html>

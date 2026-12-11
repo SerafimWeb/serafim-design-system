@@ -1,0 +1,490 @@
+{
+  "versao": "1.0.0",
+  "data": "2026-12-11",
+  "fonte": "Mapa de migração: cada valor de marca encontrado em uso (levantamento de 11/12/2026, por leitura dos arquivos citados) e para onde ele deve ir. `destino`: um token (migrar), 'manter' (é de outra marca ou do jogo; não é desvio), ou 'DECIDIR' (precisa do dono). Nada daqui foi aplicado aos projetos de origem.",
+  "papeis": [
+    {
+      "papel": "Ciano / cor de marca",
+      "canonico": "s-ion #2fd4ee",
+      "achados": [
+        {
+          "valor": "#2fd4ee",
+          "onde": [
+            "serafim13/src/styles/tokens.css",
+            "serafim13: LandingPage, QuizSegurancaPage, ScanPublicPage, VerifyCertPage, CheckupOnboardingPage",
+            "serafimweb/familia-digital/serafim-brand.css",
+            "serafimweb/fullspectrum/*, engine.html"
+          ],
+          "destino": "s-ion",
+          "nota": "já é o canônico"
+        },
+        {
+          "valor": "#34d2e6",
+          "onde": [
+            "tokens.css v1 (resto no s-glow-cyan)"
+          ],
+          "destino": "s-ion",
+          "nota": "ciano antigo, corrigido na v2"
+        },
+        {
+          "valor": "#00e5ff",
+          "onde": [
+            "serafimweb/index.html (--cyan)",
+            "SERAFIMCYBERSIMULATOR style.css (--cyan)",
+            "D:\\DECEPTICONS client (--cyan, aliados no jogo)"
+          ],
+          "destino": "DECIDIR",
+          "nota": "ciano do conjunto neon verde da home/Range; no jogo é a cor dos aliados"
+        },
+        {
+          "valor": "#00eaff",
+          "onde": [
+            "serafim13/src/index.css (--neon-cyan: 185 100% 50%, convertido de HSL)"
+          ],
+          "destino": "DECIDIR",
+          "nota": "app interno"
+        },
+        {
+          "valor": "#00d4ff",
+          "onde": [
+            "serafim13/tailwind.config.js (serafim.cyan)"
+          ],
+          "destino": "s-ion",
+          "nota": "mesmo valor do ciano do Olho do Pai"
+        },
+        {
+          "valor": "#00d4ff (Olho do Pai)",
+          "onde": [
+            "ODPv9/web (53 ocorrências em dashboard, login, landing)",
+            "ODPv9/android themes.xml (colorPrimary)"
+          ],
+          "destino": "manter",
+          "nota": "tema olho-do-pai: o ciano do operacional. Identidade do produto"
+        },
+        {
+          "valor": "#2eb8ff",
+          "onde": [
+            "pauta/videos/_casa/objetos.js (AZ)",
+            "conta A: brand do video.json"
+          ],
+          "destino": "manter",
+          "nota": "azul do MASCOTE nos vídeos; papel diferente do ION. Ver docs/03"
+        },
+        {
+          "valor": "#60a5fa",
+          "onde": [
+            "referencia/legado-2026-05 (b3)",
+            "serafim13/public/curso (colors_and_type.css, ui.jsx, app.jsx)",
+            "read-me (15 arquivos)"
+          ],
+          "destino": "DECIDIR",
+          "nota": "azul de ênfase da geração de maio; o curso em produção e o read-me ainda estão nele"
+        },
+        {
+          "valor": "#2563eb",
+          "onde": [
+            "referencia/legado-2026-05 (b2, CTA)",
+            "read-me"
+          ],
+          "destino": "DECIDIR",
+          "nota": "CTA azul da geração de maio"
+        }
+      ]
+    },
+    {
+      "papel": "Verde (ação, terminal, sucesso, time Green)",
+      "canonico": "s-green #00e87a (CTA) · s-term #3ee07f (terminal) · s-green-team #27e08a (time) · s-ok #10b981 (estado)",
+      "achados": [
+        {
+          "valor": "#00ff9d",
+          "onde": [
+            "serafimweb/index.html (--g)",
+            "SERAFIMCYBERSIMULATOR/frontend/src/style.css (--g)"
+          ],
+          "destino": "DECIDIR",
+          "nota": "verde da marca na geração \"Branding SERAFIM13\" (tema neon-verde)"
+        },
+        {
+          "valor": "#00ffb3",
+          "onde": [
+            "serafim13/src/index.css (--primary, --neon-green: 162 100% 50%, convertido de HSL)"
+          ],
+          "destino": "s-green",
+          "nota": "o 'primary' do app interno é o verde de CTA do sistema, só um pouco mais saturado"
+        },
+        {
+          "valor": "#34d399",
+          "onde": [
+            "referencia/legado-2026-05 (g3, N1)"
+          ],
+          "destino": "s-n1",
+          "nota": ""
+        },
+        {
+          "valor": "#2ecc71",
+          "onde": [
+            "pauta/videos/_casa/kit.js (COR.verde)"
+          ],
+          "destino": "manter",
+          "nota": "verde da paleta de vídeo"
+        },
+        {
+          "valor": "#39ff6a",
+          "onde": [
+            "pauta/videos/_casa/cidade.js (NEON.verde)"
+          ],
+          "destino": "manter",
+          "nota": "cor do jogo CyberMech"
+        },
+        {
+          "valor": "#5dff8a",
+          "onde": [
+            "D:\\DECEPTICONS site (--green)"
+          ],
+          "destino": "manter",
+          "nota": "tema cybermech-site: só estado positivo"
+        },
+        {
+          "valor": "#00ff88",
+          "onde": [
+            "ODPv9/web/dashboard.html (--green)",
+            "ODPv9/android themes.xml (colorSecondary)"
+          ],
+          "destino": "manter",
+          "nota": "tema olho-do-pai"
+        },
+        {
+          "valor": "#39ff6a (jogo)",
+          "onde": [
+            "D:\\DECEPTICONS client/src/styles.css (--accent)"
+          ],
+          "destino": "manter",
+          "nota": "tema cybermech-jogo: verde neon é SEMPRE o jogador. Regra do jogo, não da marca"
+        }
+      ]
+    },
+    {
+      "papel": "Fundo escuro de página",
+      "canonico": "s-black #06070d",
+      "achados": [
+        {
+          "valor": "#06070d",
+          "onde": [
+            "tokens.css",
+            "Sistema Visual",
+            "serafim-brand.css"
+          ],
+          "destino": "s-black",
+          "nota": "já é o canônico"
+        },
+        {
+          "valor": "#05060b",
+          "onde": [
+            "referencia/legado-2026-05 (--ob)",
+            "curso em produção",
+            "read-me (14 arquivos)"
+          ],
+          "destino": "s-black",
+          "nota": "quase idêntico; troca sem efeito visual perceptível"
+        },
+        {
+          "valor": "#020202",
+          "onde": [
+            "serafimweb/index.html (--bg)"
+          ],
+          "destino": "DECIDIR",
+          "nota": "preto quase puro da home (tema neon-verde)"
+        },
+        {
+          "valor": "#05080f",
+          "onde": [
+            "serafim13/src/index.css (--background: 222 47% 4%, convertido)"
+          ],
+          "destino": "DECIDIR",
+          "nota": "fundo do app interno"
+        },
+        {
+          "valor": "#07090f",
+          "onde": [
+            "ODPv9/web/dashboard.html (--bg0)",
+            "ODPv9/android themes.xml (windowBackground)"
+          ],
+          "destino": "s-black",
+          "nota": "tema olho-do-pai. É visualmente o mesmo preto que s-black; o serafim13 (tailwind serafim.bg) usa o mesmo valor e migra para s-black"
+        },
+        {
+          "valor": "#020203",
+          "onde": [
+            "SERAFIMCYBERSIMULATOR/frontend/src/style.css (--bg)"
+          ],
+          "destino": "DECIDIR",
+          "nota": "Cyber Range: \"Branding SERAFIM13\", neon verde sobre este fundo (tema neon-verde)"
+        },
+        {
+          "valor": "#0a1224",
+          "onde": [
+            "conta A: brand do video.json"
+          ],
+          "destino": "manter",
+          "nota": "fundo azul da conta A nos vídeos"
+        },
+        {
+          "valor": "#06121a",
+          "onde": [
+            "@divina.cristalina: brand do video.json; fe.js"
+          ],
+          "destino": "manter",
+          "nota": "marca separada"
+        },
+        {
+          "valor": "#090b0f",
+          "onde": [
+            "D:\\DECEPTICONS site (--bg)"
+          ],
+          "destino": "manter",
+          "nota": "tema cybermech-site"
+        },
+        {
+          "valor": "#000000",
+          "onde": [
+            "sterm-1/src/index.css (--background: 220 20% 0%)"
+          ],
+          "destino": "manter",
+          "nota": "tema sterm: preto puro de propósito (\"No-Mercy Calibration\")"
+        },
+        {
+          "valor": "#07090f",
+          "onde": [
+            "ODPv9/web/dashboard.html (--bg0)",
+            "ODPv9/android (windowBackground)",
+            "serafim13/tailwind.config.js (serafim.bg)"
+          ],
+          "destino": "manter",
+          "nota": "é o fundo do operacional e do Olho do Pai; visualmente o mesmo preto que s-black. Os três ficam em 1 valor se o dono quiser"
+        },
+        {
+          "valor": "#06080a",
+          "onde": [
+            "D:\\DECEPTICONS client/src/styles.css (--bg)"
+          ],
+          "destino": "manter",
+          "nota": "tema cybermech-jogo"
+        }
+      ]
+    },
+    {
+      "papel": "Vermelho (time RED / perigo)",
+      "canonico": "s-red-team #ff3b4a · s-red #e5484d (erro)",
+      "achados": [
+        {
+          "valor": "#e83030",
+          "onde": [
+            "sterm-1/src/index.css (--primary: 0 80% 55%, convertido)"
+          ],
+          "destino": "manter",
+          "nota": "tema sterm. Alinhar com s-red-team #ff3b4a é decisão do dono"
+        },
+        {
+          "valor": "#ff3366",
+          "onde": [
+            "serafimweb/index.html (--r)",
+            "SERAFIMCYBERSIMULATOR style.css (--red)"
+          ],
+          "destino": "manter",
+          "nota": "tema neon-verde"
+        },
+        {
+          "valor": "#ff3b5c",
+          "onde": [
+            "ODPv9/web/dashboard.html (--red)"
+          ],
+          "destino": "manter",
+          "nota": "tema olho-do-pai"
+        },
+        {
+          "valor": "#ff2d3d",
+          "onde": [
+            "D:\\DECEPTICONS client (--alert)"
+          ],
+          "destino": "manter",
+          "nota": "tema cybermech-jogo: vermelho são SEMPRE as IAs rebeldes"
+        }
+      ]
+    },
+    {
+      "papel": "Violeta (IA / plataforma)",
+      "canonico": "s-violet #7c3aed",
+      "achados": [
+        {
+          "valor": "#7c3aed",
+          "onde": [
+            "serafim13/tailwind.config.js (serafim.purple)",
+            "serafimweb/olho-do-pai.html (--violet)"
+          ],
+          "destino": "s-violet",
+          "nota": "já é o valor do núcleo"
+        },
+        {
+          "valor": "#a64dff",
+          "onde": [
+            "serafim13/src/index.css (--neon-purple: 270 100% 65%, convertido)"
+          ],
+          "destino": "DECIDIR",
+          "nota": "app interno"
+        },
+        {
+          "valor": "#b04dff",
+          "onde": [
+            "ODPv9/web/dashboard.html (--purple)"
+          ],
+          "destino": "manter",
+          "nota": "tema olho-do-pai (extra)"
+        },
+        {
+          "valor": "#8033cc",
+          "onde": [
+            "sterm-1/src/index.css (--secondary: 270 60% 50%, convertido)"
+          ],
+          "destino": "manter",
+          "nota": "tema sterm"
+        },
+        {
+          "valor": "#a855f7",
+          "onde": [
+            "SERAFIMCYBERSIMULATOR style.css (--purple)"
+          ],
+          "destino": "manter",
+          "nota": "tema neon-verde"
+        }
+      ]
+    },
+    {
+      "papel": "Texto principal",
+      "canonico": "s-text #ece9e1",
+      "achados": [
+        {
+          "valor": "#e4e1da",
+          "onde": [
+            "referencia/legado-2026-05 (--chalk)",
+            "D:\\DECEPTICONS client/src/styles.css (#debug-panel, bloco --ds-*: o jogo ainda usa o giz do DS de maio)"
+          ],
+          "destino": "s-text",
+          "nota": ""
+        },
+        {
+          "valor": "#f8fafc",
+          "onde": [
+            "serafim13/src/index.css (--foreground: 210 40% 98%, convertido)"
+          ],
+          "destino": "DECIDIR",
+          "nota": "o app usa branco-azulado frio; o sistema usa giz quente"
+        }
+      ]
+    },
+    {
+      "papel": "Tipografia",
+      "canonico": "Cormorant Garamond (títulos) · Space Grotesk (corpo) · JetBrains Mono (terminal) · Azonix (wordmark)",
+      "achados": [
+        {
+          "valor": "Outfit",
+          "onde": [
+            "serafimweb/index.html (--ui)",
+            "SERAFIMCYBERSIMULATOR style.css (--sans)"
+          ],
+          "destino": "DECIDIR",
+          "nota": "UI da home e do Range (tema neon-verde)"
+        },
+        {
+          "valor": "IBM Plex Sans / IBM Plex Mono / Fraunces",
+          "onde": [
+            "serafim13/tailwind.config.js (sans, display)",
+            "ODPv9/web/dashboard.html (painel)"
+          ],
+          "destino": "manter",
+          "nota": "fonte de app no tema operacional (e do painel do Olho do Pai)"
+        },
+        {
+          "valor": "Inter",
+          "onde": [
+            "pauta (app)",
+            "fe-diaria-codigo (sans)",
+            "sterm-1/tailwind.config.ts",
+            "serafimweb/olho-do-pai.html (landing)"
+          ],
+          "destino": "manter",
+          "nota": "produtos próprios / tema sterm / landing do Olho do Pai"
+        },
+        {
+          "valor": "Segoe UI / Cascadia Mono",
+          "onde": [
+            "pauta/videos/_casa/kit.js"
+          ],
+          "destino": "manter",
+          "nota": "fontes do sistema no render de vídeo"
+        },
+        {
+          "valor": "Instrument Serif",
+          "onde": [
+            "pauta/videos/_casa/fe.js"
+          ],
+          "destino": "manter",
+          "nota": "só @divina.cristalina"
+        },
+        {
+          "valor": "Consolas / Courier New (+ JetBrains Mono, Bahnschrift)",
+          "onde": [
+            "D:\\DECEPTICONS client/src/styles.css"
+          ],
+          "destino": "manter",
+          "nota": "jogo: sem webfont (IDENTITY); Bahnschrift só na sala de comando"
+        },
+        {
+          "valor": "Chakra Petch / Barlow",
+          "onde": [
+            "D:\\DECEPTICONS site"
+          ],
+          "destino": "manter",
+          "nota": "tema cybermech-site; o site proíbe monoespaçada"
+        }
+      ]
+    },
+    {
+      "papel": "Restos de uma paleta roxa (vídeo)",
+      "canonico": "(nenhum: o roxo saiu da casa)",
+      "achados": [
+        {
+          "valor": "COR.roxo = #2f80ff",
+          "onde": [
+            "pauta/videos/_casa/kit.js"
+          ],
+          "destino": "DECIDIR",
+          "nota": "a chave diz 'roxo', o valor é azul. Renomear quando o kit for tocado"
+        },
+        {
+          "valor": "rgba(184,166,255,0.5)",
+          "onde": [
+            "pauta/videos/_casa/kit.js, cartaoDaSenha (borda)"
+          ],
+          "destino": "DECIDIR",
+          "nota": "lavanda: resto da paleta roxa"
+        },
+        {
+          "valor": "rgba(21,15,46,0.92)",
+          "onde": [
+            "pauta/videos/_casa/kit.js, carimbo (fundo)"
+          ],
+          "destino": "DECIDIR",
+          "nota": "roxo-escuro: resto da paleta roxa"
+        },
+        {
+          "valor": "262 70% 52% (primaria)",
+          "onde": [
+            "pauta/src/index.css (app Pauta)"
+          ],
+          "destino": "manter",
+          "nota": "o Pauta é produto próprio, com tema próprio; o roxo ali é de propósito"
+        }
+      ]
+    }
+  ]
+}
